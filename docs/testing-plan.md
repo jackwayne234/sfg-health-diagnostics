@@ -72,3 +72,27 @@ The proof that it works on real human breath, not just calibration gas.
 | + Exp 3 (real breath) | +$3-5K | Real physiological detection confirmed |
 | + Exp 4 (NO) | +$10-20K | FeNO competitor, FDA pathway opened |
 | **Total** | **$26-50K** | **Full healthcare application validated** |
+
+## Revised Cost Estimate (March 2025)
+
+If the energy application experiments are done first using the revised build plan (bulk PPLN + lower-power pump laser), the shared equipment (pump laser, PPLN oven, lock-in amp, breadboard) is already purchased. Healthcare-specific incremental costs:
+
+| Path | Incremental Cost | What You Validate |
+|------|-----------------|-------------------|
+| Exp 1 (acetone) | $500-1,500 | Acetone vapor + gas cell only (shares CH4 crystal) |
+| + Exp 2 (multi-bio) | +$2,000-4,000 | Additional PPLN grating positions + calibration gases |
+| + Exp 3 (real breath) | +$500-2,500 | Tedlar bags + breath collection setup |
+| + Exp 4 (NO) | +$8,000-15,000 | 5.26 um crystal (edge of PPLN range, may need alt crystal) |
+| **Total (incremental)** | **$11,000-23,000** | **Full healthcare application validated** |
+
+See [sfg-energy-monitor/docs/build-plan.md](https://github.com/jackwayne234/sfg-energy-monitor/blob/main/docs/build-plan.md) for shared equipment BOM and suppliers.
+
+## Prior Art
+
+The SFG upconversion approach used here has been validated by multiple independent groups:
+
+- **79.6 ppb CO detection** with 14 cm path using PPLN SFG to silicon detector (arXiv:2601.15981, 2025) — validates the CO breath biomarker channel
+- **86% internal upconversion efficiency** in PPLN waveguides (2025) — validates the upgrade path to waveguide chips for improved sensitivity
+- **NUTMEG Project** (Covesion + QLM, Innovate UK funded, 2024) — building a portable multi-gas sensor using this exact architecture, includes NH3 as a target (relevant to kidney disease biomarker)
+
+See [sfg-energy-monitor/docs/prior-art.md](https://github.com/jackwayne234/sfg-energy-monitor/blob/main/docs/prior-art.md) for full citations and analysis.
